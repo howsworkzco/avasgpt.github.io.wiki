@@ -11,3 +11,6 @@ Everyone was in awe when they say the capabilities of the models. They then took
 When image and video creation was introduced, people generated AI image and video content onto social media. As you are reading this, more AI generated content is created and published onto sites like **YouTube**, **Facebook**,_etc._ . And these content are now into what we now know of as **AI slop**. AvasGPT aims to be reliable and not to be used like this.
 ## The Opportunity
 In the rising demand of AI & data scientists in this world, we have sought an opportunity to meet the demands of it. 
+### The Programming knowledge of howsworkzco 
+howsworkzco had a talent for programming. He had the skill to build an AI! And therefore, we started…
+# The project of AvasGPT: Starting point

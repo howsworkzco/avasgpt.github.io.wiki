@@ -3,3 +3,8 @@
 ***
 # This week’s suggested articles:
 `New`
+***
+# Articles for newcomers
+`Most visited!`
+`Hot!`
+`Hot Topic!`

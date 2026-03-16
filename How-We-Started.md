@@ -14,3 +14,4 @@ In the rising demand of AI & data scientists in this world, we have sought an op
 ### The Programming knowledge of howsworkzco 
 howsworkzco had a talent for programming. He had the skill to build an AI! And therefore, we started…
 # The project of AvasGPT: Starting point
+Our first and initial goal was to

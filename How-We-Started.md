@@ -6,7 +6,7 @@
 
 
 In the present, there are large language models like **ChatGPT**,**Claude**,**Gemini**,_etc._
-Everyone was in awe when they saw the capabilities of the models. They then took the models as part of their life and routine, relying on it whenever they wanted to, because they can and think that the models can be relied on.
+Everyone was in awe when they saw the capabilities of the models. They then introduced the models as part of their life and routine, relying on it whenever they wanted to, because they can and think that the models can be relied on.
 ## The Problem
 When image and video creation was introduced, people generated AI image and video content onto social media. As you are reading this, more AI generated content is created and published onto sites like **YouTube**, **Facebook**,_etc._ . And these content are now into what we now know of as **AI slop**. AvasGPT aims to be reliable and not to be used like this.
 ## The Opportunity

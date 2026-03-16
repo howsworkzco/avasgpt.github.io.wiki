@@ -14,4 +14,4 @@ In the rising demand of AI & data scientists in this world, we have sought an op
 ### The Programming knowledge of howsworkzco 
 howsworkzco had a talent for programming. He had the skill to build an AI! And therefore, we started…
 # The project of AvasGPT: Starting point
-Our first and initial goal was to
+Our first and initial goal was to create an AI image generator and an NLP AI. We started by creating a __really,reeeally__ small AI using PyTorch, and then trained it through openwebtext by skylion007 on HuggingFace (HF). The result? It learned how to use quotation marks, commas, and other symbols. It was first nonsensical, then it was slowly learning. The sentences it produces does not make sense, but it has spelled the words correctly. After three hours of training, it became…a politician!? Apparently it was talking about federal stuff in the United States. This proved that

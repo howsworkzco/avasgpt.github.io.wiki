@@ -15,7 +15,7 @@ Community leaders will enforce these standards and take action against inappropr
 This policy applies to all project spaces and public representations of the community.
 
 ## Reporting
-Look at the [Reporting Guide]()
+Look at the [Reporting Guide](https://github.com/howsworkzco/avasgpt.github.io/wiki/Reporting-Guide)
 
 ## Attribution
 Adapted from [Contributor Covenant](https://www.contributor-covenant.org) version 2.1.

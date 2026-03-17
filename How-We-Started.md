@@ -16,10 +16,10 @@ howsworkzco had a talent for programming. He had the skill to build an AI! And t
 # The project of AvasGPT: Starting point
 Our first and initial goal was to create an AI image generator and an NLP AI. We started by creating a __really,reeeally__ small AI using PyTorch, and then trained it through openwebtext by skylion007 on HuggingFace (HF). The result? It learned how to use quotation marks, commas, and other symbols. It was first nonsensical, then it was slowly learning. The sentences it produces does not make sense, but it has spelled the words correctly. After three hours of training, it became…a politician!? Apparently it was talking about federal stuff in the United States. This proved that any AI has the capability to reach it’s goal, no matter the size.  
 
-## The Logs of AvasGPT from the 1st Hour
+## The Logs of AvasGPT from the 1st Hour 
 
 Resuming AvasGPT...
-Training with Cosine Decay...
+Training with Cosine Decay...  
 Step 3000 | Loss 6.0707 | LR 2.82e-04
 Sample: Artificial Intelligence is not a bit of young people in California, waiting for them,” he said. “There is no reason for you on the road and internet characters.”
 

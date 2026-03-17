@@ -7,7 +7,7 @@
     <li>[[Introduction]]</li>
     <li>[[General information]]</li>
     <li>[[How We Started]]</li>
-    <li>[[User-Generated Pages]]</li>
+    <li><a href=“ https://github.com/howsworkzco/avasgpt.github.io/wiki/User%E2%80%90Generated-Pages#check-out-some-of-the-user-generated-pages-here”>User-Generated Pages</a></li>
   </ul>
 </details>
 
@@ -32,4 +32,6 @@
 </details>
 
 ---
-<sub>*To add a page here, edit this sidebar.*</sub>
+<sub>*
+***
+</sub>

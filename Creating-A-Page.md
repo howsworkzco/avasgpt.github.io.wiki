@@ -6,10 +6,10 @@ Firstly, head over to . . .
 # 🛑 Before posting
 Before you are posting a page, you have to add this into the title:  
 Either  
-`YOURTITLE:TOPIC` if its a discussion topic, or  
-`YOURTITLE:DISCUSSION` if its a discussion, or  
-`YOURTITLE:DISCOVERY` if it’s a discovery, or  
-`YOURTITLE:QUESTION` if it’s a question.
+`User-Generated Pages/YOURTITLE:TOPIC` if its a discussion topic, or  
+`User-Generated Pages/YOURTITLE:DISCUSSION` if its a discussion, or  
+`User-Generated Pages/YOURTITLE:DISCOVERY` if it’s a discovery, or  
+`User-Generated Pages/YOURTITLE:QUESTION` if it’s a question.
 ***
 # ✍️ Wiki Contribution Guidelines
 We value your help in keeping this documentation accurate. Please follow these guidelines when editing or adding new pages.

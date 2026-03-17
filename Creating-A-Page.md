@@ -2,7 +2,7 @@
 Maybe it’s an interesting discovery? Or a burning question that needs to be answered immediately!  
 If it’s a discussion topic, a discovery, or a question, you can create a page to share it with the world!
 # How do i create a page?
-Firstly, head over to . . . 
+Firstly, click or press the `New Page` button. Secondly, fill in the title with the addition of the next section below.Thirdly, look at the contribution guidelines, then start writing your content.
 # 🛑 Before posting
 Before you are posting a page, you have to add this into the title:  
 Either  

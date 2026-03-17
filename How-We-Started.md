@@ -77,5 +77,7 @@ The study of the U.S.
 
 
 —————-End of 13 Feb Training—————-
+## Analyzing
+If you look carefully at the number of losses, you will see that the general trend is that it is generally decreasing from the start to end, although for the first 3 generations, it was increasing. It was then that the AI realized it was wrong, and did not make the same mistake again.
 
 

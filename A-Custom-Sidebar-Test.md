@@ -31,7 +31,15 @@
   </ul>
 </details>
 
+<details>
+<summary>📑 <b>User-Generated Pages</b></summary>
+<ul>
+<li>[[page title here]]
+<li>[[page title here]]
+</ul>
+</details>
+
 ---
-<sub>*
-***
+<sub>
+All default pages by howsworkzco.
 </sub>

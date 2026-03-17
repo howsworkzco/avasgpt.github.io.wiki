@@ -9,7 +9,10 @@ Either
 `User-Generated Pages/YOURTITLE:TOPIC` if its a discussion topic, or  
 `User-Generated Pages/YOURTITLE:DISCUSSION` if its a discussion, or  
 `User-Generated Pages/YOURTITLE:DISCOVERY` if it’s a discovery, or  
-`User-Generated Pages/YOURTITLE:QUESTION` if it’s a question.
+`User-Generated Pages/YOURTITLE:QUESTION` if it’s a question.  
+
+And then, once you post your page, please send the link for the page so that a moderator can help you add it to the sidebar.   Please contact `howsworkzco@gmail.com` with your link in order for your page to be moderated and sent.  
+If your page is not in the custom sidebar, it may be due to moderation reasons. The email provided will send you an email with the reason why it is not on the custom sidebar. Please change it according to the feedback given.
 ***
 # ✍️ Wiki Contribution Guidelines
 We value your help in keeping this documentation accurate. Please follow these guidelines when editing or adding new pages.

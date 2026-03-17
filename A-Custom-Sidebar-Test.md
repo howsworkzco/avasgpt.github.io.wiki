@@ -41,7 +41,7 @@
 <details>
 <summary>📁 <b>Development Team Pages</b></summary>
 <ul>
-<li>[[Development Team]]
+<li>[[Development Team Updates:DISCUSSION]]
 <li>
 </ul>
 </details>

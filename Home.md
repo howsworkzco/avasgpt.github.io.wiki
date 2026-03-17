@@ -10,7 +10,7 @@
 
 ***
 # Articles for newcomers
-`Most visited!`
+[[How We Started]] `Most visited!`
 `Hot!`
 `Hot Topic!`
 

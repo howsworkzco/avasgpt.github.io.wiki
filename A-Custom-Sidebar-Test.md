@@ -38,8 +38,16 @@
 <li>[[page title here]]
 </ul>
 </details>
+<details>
+<summary>📁 <b>Development Team Pages</b></summary>
+<ul>
+<li>[[Development Team]]
+<li>
+</ul>
+</details>
 
----
+***
+
 <sub>
 All default pages by howsworkzco.
 </sub>

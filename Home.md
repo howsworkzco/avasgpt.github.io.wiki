@@ -6,7 +6,7 @@
 
 ***
 # This week’s suggested articles:
-`New`
+[[Development Team Updates:DISCUSSION]]`New`
 
 ***
 # Articles for newcomers

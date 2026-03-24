@@ -82,6 +82,6 @@ If you look carefully at the number of losses, you will see that the general tre
 # The project of AvasGPT: a sudden downfall
 Training the AI was easy as ABC. It was going smoothly…until…it produced a corrupted output. We quickly checked the logs…the AI had been data poisoned after we trained it on a new dataset.
 This can’t be happening! We quickly checked the dataset. It turns out that our dataset had some malicious text in it that changed the AI. By the time we checked, it was already too late…we couldn’t save it anymore.  
-And from there we created a new AI…
+And from there we created a new AI. **We will never give up, no matter how many times we fall. We will reach to our goal, no matter what.**
 
 

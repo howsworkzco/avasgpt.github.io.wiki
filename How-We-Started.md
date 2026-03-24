@@ -78,6 +78,10 @@ The study of the U.S.
 
 —————-End of 13 Feb Training—————-
 ## Analyzing
-If you look carefully at the number of losses, you will see that the general trend is that it is generally decreasing from the start to end, although for the first 3 generations, it was increasing. It was then that the AI realized it was wrong, and did not make the same mistake again.
+If you look carefully at the number of losses, you will see that the general trend is that it is generally decreasing from the start to end, although for the first 3 generations, it was increasing. It was then that the AI realised it was wrong, and did not make the same mistake again.  
+# The project of AvasGPT: a sudden downfall
+Training the AI was easy as ABC. It was going smoothly…until…it produced a corrupted output. We quickly checked the logs…the AI had been data poisoned after we trained it on a new dataset.
+This can’t be happening! We quickly checked the dataset. It turns out that our dataset had some malicious text in it that changed the AI. By the time we checked, it was already too late…we couldn’t save it anymore.  
+And from there we created a new AI…
 
 

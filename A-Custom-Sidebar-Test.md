@@ -7,7 +7,7 @@
     <li>[[Introduction]]</li>
     <li>[[General information]]</li>
     <li>[[How We Started]]</li>
-    <li><a href=“ https://github.com/howsworkzco/avasgpt.github.io/wiki/User%E2%80%90Generated-Pages#check-out-some-of-the-user-generated-pages-here”>User-Generated Pages</a></li>
+    <li><a href=“ https://github.com/howsworkzco/avasgpt.github.io/wiki/User%E2%80%90Generated-Pages#check-out-some-of-the-user-generated-pages-here”>Create A Page</a></li>
   </ul>
 </details>
 

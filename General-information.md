@@ -3,6 +3,6 @@
 ### **AI Type:** 
 NLP
 ### **Status:** 
-WIP,ShutDown, Still In Training
+WIP,Still In Training
 ### **Version:**
 1.0 Alpha (Pre-22)
